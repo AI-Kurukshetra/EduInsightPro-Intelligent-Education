@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fff8ee;
+  --foreground: #24180a;
+  --foreground-muted: #6b5a47;
+  --primary: #e89328;
+  --primary-strong: #b96508;
+  --primary-soft: #fff0dc;
+  --primary-soft-border: #f5d1a4;
+  --secondary-soft: #fff7ed;
+  --secondary-border: #f3debf;
+  --panel-border: #f0e1c9;
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-display: Arial, Helvetica, sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(232, 147, 40, 0.18), transparent 26%),
+    radial-gradient(circle at bottom right, rgba(246, 217, 175, 0.38), transparent 34%),
+    linear-gradient(180deg, #fffaf4 0%, #f7efe4 100%);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(232, 147, 40, 0.22);
+}
+
+.input {
+  width: 100%;
+  border: 1px solid var(--panel-border);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 0.85rem 1rem;
+  color: var(--foreground);
+  font: inherit;
+  outline: none;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    background-color 150ms ease;
+}
+
+.input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(232, 147, 40, 0.14);
+}
+
+.input:disabled {
+  background: #fbf7f2;
+  color: #9a856d;
+  cursor: not-allowed;
+}

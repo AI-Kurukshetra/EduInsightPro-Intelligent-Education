@@ -1,0 +1,12 @@
+
+> classly@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.4.96:3000
+- Environments: .env.local
+
+✓ Starting...
+✓ Ready in 2.4s
+ GET / 500 in 4.3s (compile: 3.2s, render: 1028ms)
